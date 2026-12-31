@@ -9,6 +9,6 @@ jobs:
         with: { distribution: temurin, java-version: 21 }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.11.1' }
-      - run: unzip -o fs-boostfps.zip && cd fs-boostfps && gradle build
+      - run: unzip -o fs-teksturki.zip && cd fs-teksturki && gradle build
       - uses: actions/upload-artifact@v4
-        with: { name: fs-boostfps, path: fs-boostfps/build/libs/*.jar }
+        with: { name: fs-teksturki, path: fs-teksturki/build/libs/*.jar }
